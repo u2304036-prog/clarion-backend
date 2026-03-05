@@ -1,0 +1,14 @@
+flask>=3.0
+flask-cors
+gunicorn
+werkzeug
+PyPDF2
+scikit-learn
+python-dotenv
+langchain
+langchain-openai
+langchain-community
+langchain-core
+langchain-text-splitters
+openai
+chromadb
